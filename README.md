@@ -15,7 +15,7 @@ Install Hugo (the version in `.github/workflows/pages.yml`), then run `hugo serv
 | Add an event | New file `content/event/<url-name>.md` |
 | Technical Steering Team | `data/tst.yaml` |
 | Deployments and the home page logos | `data/deployments.yaml` |
-| SD-Core, SD-RAN, OnRamp, SMaRT-5G | `content/sd-core.md` and so on |
+| SD-Core, Aether Near-RT RIC, OnRamp, SMaRT-5G | `content/sd-core.md`, `content/sd-ran.md` and so on |
 | Menu | `hugo.toml` |
 | Colours and layout | `assets/css/main.css` |
 

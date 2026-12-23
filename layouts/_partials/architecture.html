@@ -2,7 +2,7 @@
      Interface names follow the 3GPP and O-RAN architectures: N2, N3, N4, N6 and E2. */ -}}
 {{- $ran := "sd-ran/" | relURL }}{{ $core := "sd-core/" | relURL }}{{ $ramp := "onramp/" | relURL }}{{ $smart := "smart-5g/" | relURL -}}
 <figure class="arch">
-<svg class="wide" viewBox="0 0 1200 440" role="group" aria-label="Aether architecture. Devices connect over 5G radio to an edge cloud running SD-RAN and SD-Core, which carries traffic to edge apps and the Internet. OnRamp deploys the platform.">
+<svg class="wide" viewBox="0 0 1200 440" role="group" aria-label="Aether architecture. Devices connect over 5G radio to an edge cloud running Aether Near-RT RIC and SD-Core, which carries traffic to edge apps and the Internet. OnRamp deploys the platform.">
   <defs><path id="up" d="M108 296H1092"/><path id="cp" d="M232 256H692V214"/></defs>
   <rect class="cloud" x="300" y="16" width="730" height="408" rx="20"/>
   <text class="cap" x="324" y="46">Kubernetes edge cloud</text>
@@ -20,7 +20,7 @@
 
   <a href="{{ $smart }}" class="node"><rect x="324" y="64" width="260" height="56" rx="10"/><text x="344" y="88">SMaRT-5G</text><text class="sub" x="344" y="107">Energy savings control loop</text></a>
   <g class="node still"><rect x="640" y="64" width="366" height="56" rx="10"/><text x="660" y="88">Aether Management Plane</text><text class="sub" x="660" y="107">Runtime API for slices and subscribers</text></g>
-  <a href="{{ $ran }}" class="node"><rect x="324" y="146" width="260" height="84" rx="10"/><text class="big" x="344" y="182">SD-RAN</text><text class="sub" x="344" y="208">Near real-time RIC and xApps</text></a>
+  <a href="{{ $ran }}" class="node"><rect x="324" y="146" width="260" height="84" rx="10"/><text class="big" x="344" y="182">Aether Near-RT RIC</text><text class="sub" x="344" y="208">RIC and xApps, formerly SD-RAN</text></a>
   <a href="{{ $core }}" class="node"><rect x="640" y="146" width="366" height="184" rx="10"/><text class="big" x="660" y="174">SD-Core</text>
     <path class="wire" d="M640 256H692V214M825 214V274"/><path class="wire user" d="M640 296H700M960 296H1006"/>
     <g class="nf"><rect x="660" y="184" width="64" height="30" rx="6"/><text x="692" y="204">AMF</text><rect x="793" y="184" width="64" height="30" rx="6"/><text x="825" y="204">SMF</text><rect x="880" y="184" width="106" height="30" rx="6"/><text x="933" y="204">PCF, UDM…</text></g>
@@ -37,7 +37,7 @@
     <circle class="ctl" r="4"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#cp"/></animateMotion></circle>
   </g>
 </svg>
-<svg class="tall" viewBox="0 0 340 596" role="group" aria-label="Aether architecture. Devices connect over 5G radio to an edge cloud running SD-RAN and SD-Core, which carries traffic to edge apps and the Internet. OnRamp deploys the platform.">
+<svg class="tall" viewBox="0 0 340 596" role="group" aria-label="Aether architecture. Devices connect over 5G radio to an edge cloud running Aether Near-RT RIC and SD-Core, which carries traffic to edge apps and the Internet. OnRamp deploys the platform.">
   <defs><path id="upv" d="M40 62V560"/></defs>
   <text class="lab start" x="66" y="32">Devices and small cells</text>
   <g class="tower"><path d="M40 24V62"/><circle cx="40" cy="22" r="5"/><path class="sig" d="M29 33a16 16 0 1 1 22 0"/></g>
@@ -45,7 +45,7 @@
   <text class="cap" x="66" y="104">Kubernetes edge cloud</text>
   <path class="wire user" d="M40 62V560M40 366H84"/>
   <a href="{{ $smart }}" class="node"><rect x="66" y="118" width="254" height="58" rx="10"/><text x="82" y="143">SMaRT-5G</text><text class="sub" x="82" y="163">Energy savings control loop</text></a>
-  <a href="{{ $ran }}" class="node"><rect x="66" y="190" width="254" height="66" rx="10"/><text class="big" x="82" y="218">SD-RAN</text><text class="sub" x="82" y="241">Near real-time RIC and xApps</text></a>
+  <a href="{{ $ran }}" class="node"><rect x="66" y="190" width="254" height="66" rx="10"/><text class="big" x="82" y="218">Aether Near-RT RIC</text><text class="sub" x="82" y="241">RIC and xApps, formerly SD-RAN</text></a>
   <a href="{{ $core }}" class="node"><rect x="66" y="270" width="254" height="136" rx="10"/><text class="big" x="82" y="298">SD-Core</text>
     <g class="nf"><rect x="84" y="308" width="62" height="28" rx="6"/><text x="115" y="327">AMF</text><rect x="154" y="308" width="62" height="28" rx="6"/><text x="185" y="327">SMF</text><rect x="224" y="308" width="84" height="28" rx="6"/><text x="266" y="327">PCF…</text></g>
     <g class="nf upf"><rect x="84" y="348" width="224" height="40" rx="6"/><text x="196" y="373">UPF</text></g></a>

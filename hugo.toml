@@ -5,7 +5,7 @@ enableRobotsTXT = true
 disableKinds = ['taxonomy']
 
 [params]
-  description = 'Aether is an open source 5G platform designed for the edge, with a cloud native mobile core and an O-RAN compliant RAN.'
+  description = 'Aether is an open source 5G platform designed for the edge, with a cloud native mobile core and an O-RAN near real-time RIC.'
   email = 'info@aetherproject.org'
   supportEmail = 'support@aetherproject.org'
   joinURL = 'https://enrollment.lfx.linuxfoundation.org/?project=aether-fund'

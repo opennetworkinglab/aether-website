@@ -10,9 +10,9 @@ Aether was originally designed as a managed cloud service, with a dedicated ops 
 
 Yes. [Aether is designed](https://5g.systemsapproach.org) to provide local breakout for enterprise deployments, with the 5G User Plane running on-prem and the 5G Control Plane running either locally or in a central cloud. An API gives enterprises control over a cloud-managed Connectivity-as-a-Service, including the ability to add devices, create slices that connect select devices to edge applications, and set both slice-wide and per-device QoS parameters.
 
-## Are SD-Core and SD-RAN stand-alone components?
+## Are SD-Core and Aether Near-RT RIC stand-alone components?
 
-Yes. Both [SD-Core](/sd-core/) and [SD-RAN](/sd-ran/) are implemented as Kubernetes workloads that can be installed on their own, or in combination with other components to build an end-to-end Aether connectivity service. Each possible combination, including both emulated and physical radios, corresponds to an [OnRamp](/onramp/) blueprint. Users are also free to directly download the Helm Charts and Docker Images that implement SD-Core and SD-RAN, respectively, and install them using their own deployment machinery.
+Yes. Both [SD-Core](/sd-core/) and [Aether Near-RT RIC](/sd-ran/) (formerly SD-RAN) are implemented as Kubernetes workloads that can be installed on their own, or in combination with other components to build an end-to-end Aether connectivity service. Each possible combination, including both emulated and physical radios, corresponds to an [OnRamp](/onramp/) blueprint. Users are also free to directly download the Helm Charts and Docker Images that implement SD-Core and Aether Near-RT RIC, respectively, and install them using their own deployment machinery.
 
 ## What is Aether's backstory?
 
