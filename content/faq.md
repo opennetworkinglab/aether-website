@@ -25,6 +25,6 @@ There are many ways you can get involved:
 - [Join the Aether Project as a member](https://enrollment.lfx.linuxfoundation.org/?project=aether-fund)
 - [Attend meetings](https://zoom-lfx.platform.linuxfoundation.org/meetings/aether-fund)
 - [Sign up for the Aether mailing list](https://lists.aetherproject.org/g/announce)
-- [Join the Aether Slack channel](https://onf-community.slack.com/)
+- [Join the Aether Slack channel](https://aether5g-project.slack.com/)
 - [View the Aether v2.2.0-dev webinar](https://youtu.be/XsqAnBNUlIY)
 - [Review the Aether documentation](https://docs.aetherproject.org/)
