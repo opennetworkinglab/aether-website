@@ -9,7 +9,7 @@
   <aside><h2>Project resources</h2>{{ partial "resources.html" .Params.resources }}</aside>
 </div>
 {{ with .Params.diagram }}
-<div class="wrap"><figure class="diagram">{{ partial "img.html" (dict "src" .src "alt" .alt "width" 1100) }}</figure></div>
+<div class="wrap"><figure class="diagram">{{ partial "img.html" (dict "src" .src "alt" .alt "width" 1100) }}{{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure></div>
 {{ end }}
 {{ with .Params.videos }}<div class="wrap section videos">{{ range . }}{{ partial "video.html" . }}{{ end }}</div>{{ end }}
 {{ end }}

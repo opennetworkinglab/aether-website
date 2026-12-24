@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {{- $desc := .Params.description | default (cond .IsHome site.Params.description (.Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 155)) | default site.Params.description }}
-  {{- $title := cond .IsHome "Aether Project: open source 5G for the edge" (printf "%s | %s" .Title site.Title) }}
+  {{- $desc := .Description | default (cond .IsHome site.Params.description (.Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 155)) | default site.Params.description }}
+  {{- $title := cond .IsHome "Aether Project: open source 5G for the edge" (.Params.headTitle | default (printf "%s | %s" .Title site.Title)) }}
   <title>{{ $title }}</title>
   <meta name="description" content="{{ $desc }}">
   <link rel="canonical" href="{{ .Permalink }}">
-  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:title" content="{{ .Params.headTitle | default .Title }}">
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:type" content="{{ if eq .Type "post" }}article{{ else }}website{{ end }}">

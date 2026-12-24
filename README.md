@@ -16,6 +16,7 @@ Install Hugo (the version in `.github/workflows/pages.yml`), then run `hugo serv
 | Technical Steering Team | `data/tst.yaml` |
 | Deployments and the home page logos | `data/deployments.yaml` |
 | SD-Core, Aether Near-RT RIC, OnRamp, SMaRT-5G | `content/sd-core.md`, `content/sd-ran.md` and so on |
+| Title and summary of a page in search results | `headTitle` (optional) and `description` at the top of the page's file |
 | Menu | `hugo.toml` |
 | Colours and layout | `assets/css/main.css` |
 
