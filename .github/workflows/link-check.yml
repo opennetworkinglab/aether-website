@@ -1,0 +1,39 @@
+name: Link Check
+
+# Checks external links. They break for reasons unrelated to a change, so this
+# does not run on pull requests. pages.yml checks internal links there.
+on:
+  schedule:
+    - cron: '0 7 1 * *' # monthly
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  external-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # Reads the source files, so Hugo is not needed.
+      # 403, 429 and 999 are accepted because LinkedIn, Slack, ACM and others send
+      # them to bots. Excluded: GitHub's new-issue pages, which need a login, and
+      # the URL template in layouts/_partials/video.html.
+      - name: Check external links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --scheme https
+            --scheme http
+            --exclude-loopback
+            --accept '200..=299,403,429,999'
+            --exclude '^https://github\.com/.+/issues/new'
+            --exclude 'watch\?v=\{'
+            --root-dir '${{ github.workspace }}/static'
+            './README.md'
+            './hugo.toml'
+            './content/**/*.md'
+            './data/**/*.yaml'
+            './layouts/**/*.html'

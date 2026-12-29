@@ -1,0 +1,17 @@
+# Hugo is not tracked here. To update it, change HUGO_VERSION and HUGO_SHA256 in
+# workflows/pages.yml.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: tuesday
+      time: "21:00"
+      timezone: America/Los_Angeles
+    cooldown:
+      default-days: 7
+    groups:
+      actions-deps:
+        patterns:
+          - "*"
