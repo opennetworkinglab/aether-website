@@ -49,7 +49,7 @@ Put images and PDFs in `static/wp-content/uploads/` and link to them as `/wp-con
 
 ## Publishing
 
-Every pull request is built as a check. Merging to `main` publishes the site.
+Every pull request is built as a check. Merging to `main` publishes the site, but only in the `opennetworkinglab` organization. Forks build the site without publishing it.
 
 One-time setup, in the repository's **Settings → Pages**:
 

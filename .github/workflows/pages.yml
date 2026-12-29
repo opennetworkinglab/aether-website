@@ -30,7 +30,7 @@ jobs:
           rm hugo.tar.gz
       - name: Read the Pages address
         id: pages
-        if: github.event_name != 'pull_request'
+        if: github.repository_owner == 'opennetworkinglab' && github.event_name != 'pull_request'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Build
         env:
@@ -48,12 +48,13 @@ jobs:
             --root-dir '${{ github.workspace }}/public'
             './public/**/*.html'
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
-        if: github.event_name != 'pull_request'
+        if: github.repository_owner == 'opennetworkinglab' && github.event_name != 'pull_request'
         with:
           path: public
 
+  # Only the opennetworkinglab repository publishes the site. Forks just build it.
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.repository_owner == 'opennetworkinglab' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:
